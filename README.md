@@ -40,5 +40,7 @@ Opencore EFI for M920X Tiny
 2. Instead of using OCLP for modern wifi root patch, this build used 
 		SimpleBCM.kext from https://github.com/laobamac/SimpleMCM
 3. Change config.plist with your own SMBios choice（iMa20,1)
-4. Must have boot-args: -amfipassbeta
+4. Must have: 1.Misc.-> Security-> SecureBootModel: Disabled
+							2.boot-args: -amfipassbeta
+							3.csr-active-config: 03080000
 5. Reboot
