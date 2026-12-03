@@ -43,4 +43,6 @@ Opencore EFI for M920X Tiny
 4. Must have: 1.Misc.-> Security-> SecureBootModel: Disabled
 							2.boot-args: -amfipassbeta
 							3.csr-active-config: 03080000
+	 Note: 	Once the installatopn completed, SecureBootModel can be restored to default
+	 				and csr-active-config: 00000000. Or leave it as is.
 5. Reboot
