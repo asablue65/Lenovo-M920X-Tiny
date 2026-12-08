@@ -1158,7 +1158,7 @@
                     <key>boot-args</key>
                     <string>keepsyms=1 -amfipassbeta</string>
                     <key>csr-active-config</key>
-                    <data>AAAAAA==</data>
+                    <data>AwgAAA==</data>
                     <key>run-efi-updater</key>
                     <string>No</string>
                 </dict>
